@@ -1,0 +1,4 @@
+interface:
+  display_name: "smile ipchuangjian"
+  short_description: "引导创建原创个人 IP 并生成可独立使用的文章配图 Skill"
+  default_prompt: "Use $smile-ipchuangjian 帮我创建一个自己的 IP 配图 Skill。"
